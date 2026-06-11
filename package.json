@@ -1,6 +1,0 @@
-{
-	"dependencies": {
-		"@langchain/langgraph": "^1.4.1",
-		"@langchain/core": "^1.1.48"
-	}
-}
